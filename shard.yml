@@ -1,0 +1,10 @@
+name: ara3547
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Landscape Photography Storage Estimator — estimates cards and backups for landscape frames: gigabytes, per-card load and archive total (ARA 3547, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3547:
+    main: src/main.cr
